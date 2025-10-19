@@ -1,0 +1,245 @@
+.navbar {
+  background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #64c896;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: -0.5px;
+}
+
+.brand-icon {
+  font-size: 1.8rem;
+}
+
+.navbar-brand:hover {
+  color: #7dd9a8;
+  transform: scale(1.05);
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.navbar-link:hover {
+  background-color: rgba(100, 200, 150, 0.2);
+  color: #64c896;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-left: 1.5rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid rgba(100, 200, 150, 0.3);
+}
+
+.user-greeting {
+  color: #b0d9c8;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.btn-logout {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  background: #64c896;
+  color: #1a472a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: #7dd9a8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(100, 200, 150, 0.3);
+}
+
+.btn-navbar-primary {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  background: #64c896;
+  color: #1a472a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-navbar-primary:hover {
+  background: #7dd9a8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(100, 200, 150, 0.3);
+}
+
+.btn-navbar-secondary {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  background: transparent;
+  color: white;
+  border: 2px solid #64c896;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-navbar-secondary:hover {
+  background: rgba(100, 200, 150, 0.1);
+  border-color: #7dd9a8;
+  color: #7dd9a8;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .navbar-menu {
+    gap: 1rem;
+  }
+
+  .navbar-link {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1rem 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.8rem;
+  }
+
+  .navbar-link {
+    width: 100%;
+    text-align: center;
+    padding: 0.7rem 1rem;
+  }
+
+  .navbar-user {
+    flex-direction: column;
+    margin-left: 0;
+    padding-left: 0;
+    border-left: none;
+    border-top: 2px solid rgba(100, 200, 150, 0.3);
+    padding-top: 1rem;
+    width: 100%;
+  }
+
+  .user-greeting {
+    text-align: center;
+    width: 100%;
+  }
+
+  .btn-logout {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .btn-navbar-primary,
+  .btn-navbar-secondary {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 10px;
+  }
+
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .brand-icon {
+    font-size: 1.4rem;
+  }
+
+  .navbar-link {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.7rem;
+  }
+
+  .navbar-menu {
+    gap: 0.6rem;
+  }
+
+  .navbar-user {
+    gap: 0.8rem;
+  }
+
+  .user-greeting {
+    font-size: 0.8rem;
+  }
+
+  .btn-logout,
+  .btn-navbar-primary,
+  .btn-navbar-secondary {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+}
